@@ -1,6 +1,4 @@
 cask 'neovim-nightly' do
-  conflicts_with formula: 'neovim'
-
   version :latest
   sha256 :no_check
 
